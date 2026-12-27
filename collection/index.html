@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Collection — The Ednarls Classics</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="fc4d05fa4157a851===../../tailwind.config.js">
+    /** @type {import('tailwindcss').Config} */
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'accent': '#C59B4E',
+            'light-primary': '#26110B',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#3D251E',
+            'light-on-primary-container': '#FFEDE8',
+            'light-secondary': '#7A580F',
+            'light-on-secondary': '#FFFFFF',
+            'light-secondary-container': '#FFEED8',
+            'light-on-secondary-container': '#271900',
+            'light-tertiary': '#041A17',
+            'light-on-tertiary': '#FFFFFF',
+            'light-surface': '#FBF9F6',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#F5F3F0',
+            'light-surface-container': '#EFEEEB',
+            'light-surface-container-high': '#EAE8E5',
+            'light-on-surface': '#1B1C1A',
+            'light-on-surface-variant': '#504441',
+            'light-outline': '#827470',
+            'light-outline-variant': '#D4C3BF',
+            'light-error': '#BA1A1A',
+            'light-on-error': '#FFFFFF',
+            'dark-primary': '#E5BEB3',
+            'dark-on-primary': '#432A23',
+            'dark-primary-container': '#3D251E',
+            'dark-on-primary-container': '#FFEDE8',
+            'dark-secondary': '#EDC06F',
+            'dark-on-secondary': '#422D00',
+            'dark-secondary-container': '#6A4A00',
+            'dark-on-secondary-container': '#FFEED8',
+            'dark-tertiary': '#B3CCC6',
+            'dark-on-tertiary': '#1E3430',
+            'dark-surface': '#131412',
+            'dark-surface-container-lowest': '#0E0E0D',
+            'dark-surface-container-low': '#1B1C1A',
+            'dark-surface-container': '#1F201E',
+            'dark-surface-container-high': '#2A2A28',
+            'dark-on-surface': '#E4E2DF',
+            'dark-on-surface-variant': '#D4C3BF',
+            'dark-outline': '#9C8E8A',
+            'dark-outline-variant': '#504441',
+            'dark-error': '#FFB4AB',
+            'dark-on-error': '#690005',
+          },
+          borderRadius: {
+            'sm': '4px',
+            'DEFAULT': '8px',
+            'md': '12px',
+            'lg': '16px',
+            'xl': '24px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '64px',
+            'page-margin': '32px',
+          },
+          fontFamily: {
+            'display': ['"Playfair"', 'sans-serif'],
+            'headline': ['"Playfair"', 'sans-serif'],
+            'title': ['"Alata"', 'sans-serif'],
+            'body': ['"Alata"', 'sans-serif'],
+            'label': ['"Alata"', 'sans-serif'],
+          },
+          fontSize: {
+            'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-1px', fontWeight: '700' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.5px', fontWeight: '700' }],
+            'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+            'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+            'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.5px', fontWeight: '400' }],
+            'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '150ms',
+            'surface-enter': '300ms',
+          },
+          transitionDelay: {
+            'state-change': '0ms',
+            'surface-enter': '0ms',
+          },
+          transitionTimingFunction: {
+            'state-change': 'ease-out',
+            'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+          },
+        },
+      },
+    };
+    if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    
+    <!-- Full-Bleed Shoe Background Collection Header -->
+    <header id="top" class="relative overflow-hidden bg-light-primary text-light-on-primary min-h-[380px] flex flex-col justify-between">
+      <img src="../images/header.jpg" alt="Signature black and ivory two-tone chunky penny loafer worn with brown tailored trousers" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="762153f6a2e0634e===../../images/hero_loafer_editorial.jpg">
+      <div class="absolute inset-0 bg-gradient-to-r from-light-primary/95 via-light-primary/75 to-light-primary/35" aria-hidden="true"></div>
+      <div class="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-light-primary/80 to-transparent" aria-hidden="true"></div>
+      
+      <!-- Integrated Top Navigation (Matches Lookbook Shell) -->
+      <div class="relative z-10 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-on-primary rounded-sm">
+          <span class="inline-flex items-center justify-center px-gutter-sm py-1 rounded-sm bg-light-surface-container-lowest text-light-on-surface font-headline text-title-md tracking-wider">NAR</span>
+          <span class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary leading-none">The Ednarls Classics</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Be Seen. Be Remembered.</span>
+          </span>
+        </a>
+        
+        <nav aria-label="Primary" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#collection-grid" aria-current="page" class="font-label text-label-lg text-accent border-b border-accent pb-0.5">Collection</a>
+          <a href="#craft-bar" class="font-label text-label-lg text-light-on-primary-container hover:text-light-on-primary transition-colors duration-state-change">Atelier</a>
+          <a href="#bespoke" class="font-label text-label-lg text-light-on-primary-container hover:text-light-on-primary transition-colors duration-state-change">Bespoke Fit</a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-primary-container hover:text-light-on-primary transition-colors duration-state-change">Contact</a>
+        </nav>
+        
+        <a href="#bespoke" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-2.5 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-on-primary">
+          <span data-design-text-token="label-lg">Order Now</span>
+        </a>
+      </div>
+      
+      <!-- Collection Title Block -->
+      <div class="relative z-10 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin pb-gutter-xl pt-gutter-lg flex flex-col gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="w-8 h-px bg-accent" aria-hidden="true"></span>
+          <span data-design-text-token="label-md" class="font-label text-label-md text-accent uppercase tracking-wider">What We Sell</span>
+        </div>
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+          The Footwear Collection
+        </h1>
+        <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-primary-container max-w-prose text-pretty">
+          Explore every silhouette—from two-tone penny loafers and Goodyear-welted derbies to hand-braided palm slippers and sandals.
+        </p>
+      </div>
+    </header>
+    
+    <main class="flex-1">
+      
+      <!-- Filter & Sort Bar -->
+      <section id="craft-bar" class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+          
+          <!-- Category Filter Chips -->
+          <div class="flex flex-wrap items-center gap-gutter-xs" role="group" aria-label="Filter collection by category">
+            <button type="button" data-filter="all" aria-pressed="true" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" class="catalog-filter-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors">All (8)</button>
+            <button type="button" data-filter="loafers" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="catalog-filter-btn px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors">Loafers</button>
+            <button type="button" data-filter="male" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="catalog-filter-btn px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors">Male Shoes</button>
+            <button type="button" data-filter="female" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="catalog-filter-btn px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors">Female Shoes</button>
+            <button type="button" data-filter="palm" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="catalog-filter-btn px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors">Palm Slippers</button>
+            <button type="button" data-filter="sandals" aria-pressed="false" data-component-id="chip-filter" data-component-type="chip" data-component-variant="filter" class="catalog-filter-btn px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors">Sandals</button>
+          </div>
+          
+          <!-- Count & Sort -->
+          <div class="flex items-center gap-gutter-md">
+            <span id="visible-count" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant tabular-nums">Showing 8 pairs</span>
+            <label class="flex items-center gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Sort</span>
+              <select id="sort-select" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-1.5 font-label text-label-md text-light-on-surface focus:border-light-primary focus:ring-light-primary">
+                <option value="featured">Featured</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+              </select>
+            </label>
+          </div>
+          
+        </div>
+      </section>
+      
+      <!-- 2-Column Editorial Collection Grid -->
+      <section id="collection-grid" class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-section">
+        <div id="cards-container" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
+          
+          <!-- 1. Monarch Penny Loafer -->
+          <article data-category="loafers" data-price="48000" data-index="1" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFNivfHbLea4jQr0VU8Ss9WmPf4KEKn_BKUv02ahFIW1581yFOBM6Hfh2fF0dLU-MtuU9YRphhA80Olg41AZLIU_edwmw5ZpB1j3EMpwF8DfM4wLHbI_g8NwQCvcX3KyJRPzz_hOGSuAC5-ZbO5bZq3h5mfbZL7egW8cxtFbqCrAobjbqU63xvznxevQIoyQNIzpqUPkFuzf5KZWrVZL7_qLWxP4xer7fyJrpcepDTC_tj4dRY5VUU" alt="Monarch Two-Tone Penny Loafer in black and ivory leather" class="w-full h-full object-cover" data-stitch-original-src="d70c5ecd23754840===../../images/loafer_monarch.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Monarch Penny Loafer</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦48,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Two-tone calfskin vamp set on a sculpted lugged sole for bold everyday poise.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Monarch Penny Loafer" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Loafers · EU 38–46</span>
+            </footer>
+          </article>
+          
+          <!-- 2. Oxblood Tassel Loafer -->
+          <article data-category="loafers" data-price="46000" data-index="2" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA2229BZT31lHTHR1eSre8BgLWh640uhqIK9NSfN7u-SwRRaWvWX-dv8wwksnOsqBoiB0qlFe35qEYAyR9vgWll25W_tFl2PCdTq5pea3m6yqFVNDsPIBMaOOjJ84Nor_PzB5j6ksBc3C270oSKTVABchTOZqByVlmd5U2FWFRvfsuQ6AhFxktv5T5JUQvNmqYPQaGHLztKzZSQ2SUmGOUbsyJWDzZP2-nnF8RjA5SVPG1Xhj6KVQh6ZvD3COKJQA" alt="Hand-polished oxblood burgundy leather tassel loafer" class="w-full h-full object-cover" data-stitch-original-src="fc2d188bd0aaf8a1===../../images/loafer_tassel_oxblood.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Oxblood Tassel Loafer</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦46,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hand-polished burgundy leather with braided cord tassels and stacked leather welt.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Oxblood Tassel Loafer" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Loafers · EU 39–45</span>
+            </footer>
+          </article>
+          
+          <!-- 3. Espresso Atelier Derby -->
+          <article data-category="male" data-price="52000" data-index="3" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBDPVUoxv33eaGCQCnLb5bOsGdtTsPKC-QlNJpzKk6edLRP-4-k7Ex_bYPBljPLzTHTXpG4UO4VllZvzMxWI2rZCoCP2wQF6zKZe79ggifVLoWkqPB6m5AoO-oGCJXswPBRwqkcnhfyRa8mDDtNsJwa0InH1PP33AFmPaFs3qCQ9orNKpjXVCY7xWTJgeMV1x0UCsGjnycmf_7nYNoJgNrPZJ0FxJgYuJ-hsx8S5Ghfbfl8gLL4OxlmF-3wrQ" alt="Hand-burnished espresso leather male derby shoe" class="w-full h-full object-cover" data-stitch-original-src="6f175af925069e4b===../../images/male_derby_espresso.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Espresso Atelier Derby</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦52,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hand-burnished full-grain leather with stacked heel and breathable calf lining.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Espresso Atelier Derby" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Male Shoes · EU 40–46</span>
+            </footer>
+          </article>
+          
+          <!-- 4. Obsidian Cap-Toe Oxford -->
+          <article data-category="male" data-price="55000" data-index="4" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAQ7fgAcRG9Ee_3K_3yo4DugY32XaRxN9dRReJmplwEu3kyNs32zf-yWLKtU73wuEOraNEtP6BZBBxnODvd89-uyrv-r0K6OFroKlTemHAoz4OpJOFymn1s3PKM2wJfrhxvxf7bmkBrJjq-u4IuT7dH6pzxspIMv9b4FMxa67aq7hcY75_zDkQQhywKujkFVxDKK1x3_uST3Nx68YB6A5-Ch-O_3Yb5XcM7K6LfYwriYxMpw5lGDs_9G-w" alt="Classic obsidian black cap-toe leather oxford dress shoe" class="w-full h-full object-cover" data-stitch-original-src="9d80ec7038473f51===../../images/male_oxford_black.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Obsidian Cap-Toe Oxford</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦55,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Formal closed-lacing silhouette with Goodyear-welted sole for ceremonial occasions.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Obsidian Cap-Toe Oxford" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Male Shoes · EU 40–46</span>
+            </footer>
+          </article>
+          
+          <!-- 5. Aurelia Block Mule -->
+          <article data-category="female" data-price="42000" data-index="5" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA0uFT0Thkt4ceB2VsloATNq80SDUTRBB21JH-mDSERSxltmp4nfL3EkgwTrD6wRgvI19T8UyXTWKC7y6HgF3Nwq4E3VxsBG-NPxN2omywU6oCwhVbMjZ_ZwX55bVv6uLEWfUbx-nNPkumchWMaM48fG59QBrA8XN3oYh4k9oSDdwnIA0osL-tnHz6H7hOTFyQ-r7bKgeVOjFjbHnZ_pT3qRyPjfr6UqWfsTpIegFxp7_ThBZRBps4m-wiXFKQ4zw" alt="Champagne gold and cream women&#39;s sculpted heel mule" class="w-full h-full object-cover" data-stitch-original-src="e4f8e9795e4bb30f===../../images/female_mule_champagne.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Aurelia Block Mule</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦42,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Soft cream calfskin with champagne metallic trim and balanced architectural heel.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Aurelia Block Mule" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Female Shoes · EU 37–42</span>
+            </footer>
+          </article>
+          
+          <!-- 6. Solenne Strapped Heel -->
+          <article data-category="female sandals" data-price="44000" data-index="6" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbi5XkyIqL59Tewd8zhc_eifWGxS3lxbx7rkM4_asCty-cqIRFPaIRwRfKQE15rlxoWn_ObDpVGNir0vjRnTpVS-Y1Glwfzq_g4AsYW5K19u_5x9lb43h-m8jhPqWmd6WZNvkYEWLUQ-L6RsiKzrljD_x0fdI8_v3fout0veFZKDKR5yNLfsWMaoCYoqEPKkF09GPtKK0BdBx3JxMLA494G-ZDHOEela7CNYu3dAKPOUCZNYJZMQIIiBCf0w" alt="Women&#39;s minimalist champagne gold strapped heeled sandal" class="w-full h-full object-cover" data-stitch-original-src="253869d04ddf2b4c===../../images/female_sandal_gold.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Solenne Strapped Heel</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦44,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Minimalist burnished gold straps with cushioned insole and delicate ankle buckle.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Solenne Strapped Heel" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Female Shoes · EU 37–42</span>
+            </footer>
+          </article>
+          
+          <!-- 7. Sovereign Palm Slipper -->
+          <article data-category="palm" data-price="32000" data-index="7" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBxV0NkLd79oiNUTCqAAHgOSq2kA0K_LhbP_S9aozK8RXCrxXKcksCceLX_D68CsqDbD9pIrH73Vdwxcku7fR4RH34BQ5YikRNSIS2I8PLwhldRbrF7lKW_WT6AsCIqMDh0wpBiAFSKPrfEFOsbpFAMlDKsTrkBHRPQ9IfP6o4wMozqDOsIv5PztZANuOon6-8qqQIWDz-6zm61_g9Jr93Qer95I8XhBEFXE9Yo6dulMUkLNh4X0DdrEyQUrw" alt="Bespoke cognac leather palm slippers with braided cross-straps" class="w-full h-full object-cover" data-stitch-original-src="4d24b0bd2ba18f94===../../images/palm_slipper_craft.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Sovereign Palm Slipper</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦32,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hand-braided cognac straps over a contoured memory-cushioned suede footbed.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Sovereign Palm Slipper" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Palm Slippers · EU 38–46</span>
+            </footer>
+          </article>
+          
+          <!-- 8. Atelier Buckle Sandal -->
+          <article data-category="sandals" data-price="36000" data-index="8" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+            <div class="flex flex-col gap-gutter-md">
+              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDrCEqYRAWT5DEt-70lsdU07MQ7msY1iLC5uHRBJlt3vNP64PNcDrMW0myaSP7srj3i6nSS28vMcNC4QEdKKi_5_tvRrqrzaBMUn5Psk0PaR4ECyaMHyHHPoNW6FS86JQ4QKNUH2_yYNFvcHwEYWP9YrSim67jybj_TXUBqoiMfxy3HiwksfZ155mUqIoI5qcilQCDd2ZTUkGoOjG2p1u-PDSQu4WYxKKWP6PrO5sMZr8yuWnVEDnIf" alt="Minimalist dark chocolate leather fisherman sandals with brass buckle" class="w-full h-full object-cover" data-stitch-original-src="445b830fb3c4049b===../../images/sandal_atelier.jpg">
+              </div>
+              <header class="flex items-baseline justify-between gap-gutter-sm">
+                <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Atelier Buckle Sandal</h2>
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦36,000</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Structured chocolate leather cage with brushed brass hardware and durable sole.</p>
+            </div>
+            <footer class="flex items-center justify-between gap-gutter-sm">
+              <button type="button" data-select-pair="Atelier Buckle Sandal" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-md">Select Pair</span>
+              </button>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">Sandals · EU 38–46</span>
+            </footer>
+          </article>
+          
+        </div>
+      </section>
+      
+      <!-- Full-Width Deep Espresso Bespoke & Contact Band (Matches Lookbook Shell) -->
+      <section id="bespoke" class="bg-light-primary-container text-light-on-primary-container py-section">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          
+          <!-- Order Configurator -->
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-accent uppercase tracking-wider">Personalised Fit</span>
+              <h2 data-design-text-token="display-md" class="font-display text-display-md-mobile md:text-display-md text-light-on-primary">Commission Your Pair</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container max-w-prose">Select any pair from the collection above, choose your EU size and optional monogram initials, and send your order directly via WhatsApp.</p>
+            </div>
+            
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container uppercase">EU Size</span>
+                <div class="flex flex-wrap items-center gap-gutter-xs">
+                  <button type="button" data-size="39" class="size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">EU 39</button>
+                  <button type="button" data-size="40" class="size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">EU 40</button>
+                  <button type="button" data-size="41" class="size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">EU 41</button>
+                  <button type="button" data-size="42" class="size-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums">EU 42</button>
+                  <button type="button" data-size="43" class="size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">EU 43</button>
+                  <button type="button" data-size="44" class="size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">EU 44</button>
+                  <button type="button" data-size="45" class="size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums">EU 45</button>
+                </div>
+              </div>
+              
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md items-end">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container uppercase">Monogram Initials</span>
+                  <input id="monogram-input" type="text" maxlength="3" placeholder="e.g. J.C" class="rounded-md border border-light-outline bg-light-primary px-gutter-md py-2.5 font-label text-label-lg text-light-on-primary placeholder:text-light-on-primary-container uppercase">
+                </label>
+                <div class="rounded-md bg-light-primary border border-light-outline px-gutter-md py-2.5 flex items-center justify-between">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Insole Stamp</span>
+                  <span id="monogram-preview" data-design-text-token="title-md" class="font-headline text-title-md text-accent tracking-widest">NAR · J.C</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="flex flex-wrap items-center justify-between gap-gutter-md pt-gutter-md border-t border-light-outline">
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-primary-container">Selected Build</span>
+                <span id="order-summary-text" data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary">Monarch Penny Loafer · EU 42 · Monogram &#34;J.C&#34;</span>
+              </div>
+              <a id="whatsapp-order-link" href="https://wa.me/2349137932672" target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg hover:bg-light-surface-container transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Order via WhatsApp</span>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Founder & Contact -->
+          <div id="contact" class="lg:col-span-5 rounded-lg bg-light-primary border border-light-outline p-gutter-lg md:p-gutter-xl flex flex-col gap-gutter-lg">
+            <div class="flex items-center gap-gutter-md">
+              <div class="w-14 h-14 rounded-full bg-light-surface-container-lowest text-light-on-surface flex items-center justify-center font-headline text-headline-md shrink-0">UC</div>
+              <div class="flex flex-col">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-primary">Ugwuanyi Jude Chinedu</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">C.E.O., The Ednarls Classics</p>
+              </div>
+            </div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-primary-container">
+              Direct bespoke consultations for custom widths, wedding pairs, and nationwide delivery.
+            </p>
+            <div class="flex flex-col gap-gutter-sm pt-gutter-sm border-t border-light-outline">
+              <a href="tel:09137932672" class="flex items-center justify-between py-gutter-sm text-light-on-primary hover:text-accent transition-colors">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">WhatsApp &amp; Phone</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg tabular-nums">09137932672</span>
+              </a>
+              <a href="mailto:chineduugwuanyi256@gmail.com" class="flex items-center justify-between py-gutter-sm text-light-on-primary hover:text-accent transition-colors">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-primary-container">Email</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">chineduugwuanyi256@gmail.com</span>
+              </a>
+            </div>
+          </div>
+          
+        </div>
+      </section>
+      
+    </main>
+    
+    <!-- Footer (Matches Lookbook Shell) -->
+    <footer class="bg-light-surface border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center px-gutter-sm py-1 rounded-sm bg-light-primary-container text-light-on-primary-container font-headline text-label-lg">NAR</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">The Ednarls Classics — Be Seen. Be Remembered.</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#top" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Home</a>
+          <a href="#collection-grid" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Collection</a>
+          <a href="#bespoke" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Bespoke Fit</a>
+          <a href="#contact" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface">Contact</a>
+        </div>
+      </div>
+    </footer>
+    
+  </div>
+  
+  <script>
+    (function() {
+      var cardsContainer = document.getElementById('cards-container');
+      var visibleCount = document.getElementById('visible-count');
+      var sortSelect = document.getElementById('sort-select');
+      var orderSummaryText = document.getElementById('order-summary-text');
+      var whatsappLink = document.getElementById('whatsapp-order-link');
+      var monogramInput = document.getElementById('monogram-input');
+      var monogramPreview = document.getElementById('monogram-preview');
+      
+      var state = {
+        pair: 'Monarch Penny Loafer',
+        size: '42',
+        monogram: 'J.C',
+        filter: 'all'
+      };
+      
+      function updateOrderSummary() {
+        var mono = state.monogram ? ' · Monogram "' + state.monogram + '"' : '';
+        orderSummaryText.textContent = state.pair + ' · EU ' + state.size + mono;
+        var msg = encodeURIComponent('Hello The Ednarls Classics! I would like to order: ' + state.pair + ' (EU ' + state.size + (state.monogram ? ', Monogram: ' + state.monogram : '') + ').');
+        whatsappLink.href = 'https://wa.me/2349137932672?text=' + msg;
+      }
+      
+      function applyFilterAndSort() {
+        var cards = Array.from(document.querySelectorAll('.catalog-card'));
+        var sortMode = sortSelect.value;
+        
+        cards.sort(function(a, b) {
+          if (sortMode === 'price-asc') {
+            return Number(a.getAttribute('data-price')) - Number(b.getAttribute('data-price'));
+          }
+          if (sortMode === 'price-desc') {
+            return Number(b.getAttribute('data-price')) - Number(a.getAttribute('data-price'));
+          }
+          return Number(a.getAttribute('data-index')) - Number(b.getAttribute('data-index'));
+        });
+        
+        var shown = 0;
+        cards.forEach(function(card) {
+          var cats = (card.getAttribute('data-category') || '').split(' ');
+          var match = state.filter === 'all' || cats.indexOf(state.filter) !== -1;
+          card.hidden = !match;
+          if (match) shown++;
+          cardsContainer.appendChild(card);
+        });
+        
+        visibleCount.textContent = 'Showing ' + shown + (shown === 1 ? ' pair' : ' pairs');
+      }
+      
+      document.querySelectorAll('.catalog-filter-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          state.filter = btn.getAttribute('data-filter');
+          document.querySelectorAll('.catalog-filter-btn').forEach(function(b) {
+            var active = b === btn;
+            b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            b.className = active ?
+              'catalog-filter-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors' :
+              'catalog-filter-btn px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors';
+          });
+          applyFilterAndSort();
+        });
+      });
+      
+      sortSelect.addEventListener('change', applyFilterAndSort);
+      
+      document.querySelectorAll('.select-pair-btn').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          state.pair = btn.getAttribute('data-select-pair');
+          updateOrderSummary();
+          document.getElementById('bespoke').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+      
+      document.querySelectorAll('.size-chip').forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          state.size = btn.getAttribute('data-size');
+          document.querySelectorAll('.size-chip').forEach(function(b) {
+            var active = b === btn;
+            b.className = active ?
+              'size-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums' :
+              'size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums';
+          });
+          updateOrderSummary();
+        });
+      });
+      
+      monogramInput.addEventListener('input', function() {
+        var val = monogramInput.value.toUpperCase().trim();
+        state.monogram = val;
+        monogramPreview.textContent = val ? 'NAR · ' + val : 'NAR · PLAIN';
+        updateOrderSummary();
+      });
+      
+      updateOrderSummary();
+    })();
+  </script>
+  
+  
+</body>
+
+</html>

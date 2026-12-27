@@ -153,7 +153,7 @@
         <div class="flex flex-col gap-gutter-xs">
           <h1 id="admin-login-heading" data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">Admin Portal</h1>
           <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
-            Sign in to manage footwear catalog, and  prizes.
+            Sign in to manage footwear catalog, and prizes.
           </p>
         </div>
       </header>
@@ -210,6 +210,8 @@
     
   </main>
   
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/supabase.js"></script>
   <script>
     (function() {
       var pwInput = document.getElementById('admin-password');
@@ -226,9 +228,15 @@
         toggleBtn.setAttribute('aria-pressed', isHidden ? 'true' : 'false');
       });
       
-      form.addEventListener('submit', function(e) {
+      form.addEventListener('submit', async e => {
         e.preventDefault();
+        const { error } = await db.auth.signInWithPassword({
+          email: document.getElementById('admin-email').value,
+          password: pwInput.value
+        });
         feedback.hidden = false;
+        feedback.textContent = error ? error.message : 'Signed in. Opening dashboard…';
+        if (!error) location.href = '../dashboard';
       });
     })();
   </script>

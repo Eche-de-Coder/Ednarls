@@ -31,7 +31,7 @@
             'light-surface-container': '#EFEEEB',
             'light-surface-container-high': '#EAE8E5',
             'light-on-surface': '#1B1C1A',
-            'light-on-surface-variant': '#504441',
+            'light-on-surface-variant': '#7C7A7A',
             'light-outline': '#827470',
             'light-outline-variant': '#D4C3BF',
             'light-error': '#BA1A1A',
@@ -147,14 +147,16 @@
     <!-- Full-Bleed Shoe Background Hero Header -->
     <header id="top" class="relative overflow-hidden bg-light-primary text-light-on-primary min-h-[640px] flex flex-col justify-between">
       <!-- Background Shoe Photograph -->
-      <img src="../images/header.jpg" alt="Signature black and ivory two-tone chunky penny loafer worn with brown tailored trousers" class="absolute inset-0 w-full h-full object-cover object-bottom" data-stitch-original-src="fa8ebdd366fe4ae8===../../images/hero_loafer_editorial.jpg">
+      <div id="hero-slides" class="absolute inset-0">
+        <img src="../images/header.jpg" alt="Black and ivory chunky penny loafer with brown tailored trousers" class="absolute inset-0 w-full h-full object-cover object-bottom">
+      </div>
       <!-- Directional Scrims for High-Contrast Readability -->
       <div class="absolute inset-0 bg-gradient-to-r from-light-primary/90 via-light-primary/45 to-transparent" aria-hidden="true"></div>
       <div class="absolute inset-x-0 top-0 h-28 bg-gradient-to-b from-light-primary/80 to-transparent" aria-hidden="true"></div>
       
       <!-- Integrated Top Navigation -->
       <div class="relative z-10 max-w-7xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-lg flex items-center justify-between gap-gutter-md">
-        <a href="#top" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-on-primary rounded-sm">
+        <a href="../login" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-on-primary rounded-sm">
           <span class="inline-flex items-center justify-center px-gutter-sm py-1 rounded-sm bg-light-surface-container-lowest text-light-on-surface font-headline text-title-md tracking-wider">NAR</span>
           <span class="flex flex-col">
             <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-primary leading-none">The Ednarls Classics</span>
@@ -202,6 +204,7 @@
           </div>
         </div>
       </div>
+      <div id="hero-controls" role="group" aria-label="Choose header image" class="absolute bottom-3 inset-x-0 z-20 flex justify-center gap-gutter-sm"></div>
     </header>
     
     <main class="flex-1">
@@ -238,109 +241,7 @@
         </div>
         
         <!-- 2-Column Editorial Lookbook Grid -->
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
-          
-          <!-- Pair 1 -->
-          <article data-category="loafers" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
-            <div class="flex flex-col gap-gutter-md">
-              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
-                <img src="../images/monarch-penny-loafer.jpg" alt="Monarch Two-Tone Penny Loafer in black and ivory leather" class="w-full h-full object-cover" data-stitch-original-src="556073ebe3267a6f===../../images/loafer_monarch.jpg">
-              </div>
-              <header class="flex items-baseline justify-between gap-gutter-sm">
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Monarch Penny Loafer</h3>
-                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦48,000</span>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Two-tone calfskin vamp set on a sculpted lugged sole for bold everyday poise.</p>
-            </div>
-            <footer class="flex items-center justify-between gap-gutter-sm">
-              <button type="button" data-select-pair="Monarch Penny Loafer" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
-                <span data-design-text-token="label-md">Select Pair</span>
-              </button>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Loafers</span>
-            </footer>
-          </article>
-          
-          <!-- Pair 2 -->
-          <article data-category="male" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
-            <div class="flex flex-col gap-gutter-md">
-              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
-                <img src="../images/espresso-derby.jpg" alt="Hand-burnished espresso leather male derby shoe" class="w-full h-full object-cover" data-stitch-original-src="68f9e02b3f68d717===../../images/male_derby_espresso.jpg">
-              </div>
-              <header class="flex items-baseline justify-between gap-gutter-sm">
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Espresso Atelier Derby</h3>
-                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦52,000</span>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hand-burnished full-grain leather with stacked heel and breathable lining.</p>
-            </div>
-            <footer class="flex items-center justify-between gap-gutter-sm">
-              <button type="button" data-select-pair="Espresso Atelier Derby" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
-                <span data-design-text-token="label-md">Select Pair</span>
-              </button>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Male Shoes</span>
-            </footer>
-          </article>
-          
-          <!-- Pair 3 -->
-          <article data-category="female" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
-            <div class="flex flex-col gap-gutter-md">
-              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
-                <img src="../images/aureila-block-mule.jpg" alt="Champagne gold and cream women&#39;s sculpted heel mule" class="w-full h-full object-cover" data-stitch-original-src="cdd4364b147e6464===../../images/female_mule_champagne.jpg">
-              </div>
-              <header class="flex items-baseline justify-between gap-gutter-sm">
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Aurelia Block Mule</h3>
-                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦42,000</span>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Soft cream calfskin with champagne metallic trim and balanced architectural heel.</p>
-            </div>
-            <footer class="flex items-center justify-between gap-gutter-sm">
-              <button type="button" data-select-pair="Aurelia Block Mule" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
-                <span data-design-text-token="label-md">Select Pair</span>
-              </button>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Female Shoes</span>
-            </footer>
-          </article>
-          
-          <!-- Pair 4 -->
-          <article data-category="palm" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
-            <div class="flex flex-col gap-gutter-md">
-              <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
-                <img src="../images/sovreign-palm-slipper.jpg" alt="Bespoke cognac leather palm slippers with braided cross-straps" class="w-full h-full object-cover" data-stitch-original-src="75ba5b62ee6cac85===../../images/palm_slipper_craft.jpg">
-              </div>
-              <header class="flex items-baseline justify-between gap-gutter-sm">
-                <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Sovereign Palm Slipper</h3>
-                <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦32,000</span>
-              </header>
-              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Hand-braided cognac straps over a contoured memory-cushioned suede footbed.</p>
-            </div>
-            <footer class="flex items-center justify-between gap-gutter-sm">
-              <button type="button" data-select-pair="Sovereign Palm Slipper" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
-                <span data-design-text-token="label-md">Select Pair</span>
-              </button>
-              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Palm Slippers</span>
-            </footer>
-          </article>
-          
-          <!-- Pair 5 -->
-          <article data-category="sandals" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant md:col-span-2">
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
-              <div class="md:col-span-6 rounded-md overflow-hidden bg-light-surface-container-low h-64">
-                <img src="../images/atelier-buckle-sandal.jpg" alt="Minimalist dark chocolate leather fisherman sandals with brass buckle" class="w-full h-full object-cover" data-stitch-original-src="970dd4744ebb4df9===../../images/sandal_atelier.jpg">
-              </div>
-              <div class="md:col-span-6 flex flex-col gap-gutter-md">
-                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider">Sandals</span>
-                <div class="flex items-baseline justify-between gap-gutter-sm">
-                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Atelier Buckle Sandal</h3>
-                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-secondary tabular-nums">₦36,000</span>
-                </div>
-                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Structured chocolate leather cage with brushed brass hardware and durable sole—built for warm-weather comfort.</p>
-                <div>
-                  <button type="button" data-select-pair="Atelier Buckle Sandal" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
-                    <span data-design-text-token="label-md">Select Pair</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-          </article>
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch">
           
         </div>
       </section>
@@ -442,56 +343,182 @@
     
   </div>
   
+  
+  <!-- Product Buy Modal -->
+  <div id="product-modal" hidden role="dialog" aria-modal="true" aria-labelledby="m-name" class="fixed inset-0 z-50 flex items-center justify-center p-gutter-md bg-light-primary/65 backdrop-blur-sm">
+    <div class="relative w-full max-w-2xl rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-2xl max-h-[90vh] overflow-y-auto">
+      <button id="close-buy-modal" type="button" aria-label="Close product modal" class="absolute top-gutter-md right-gutter-md z-10 w-10 h-10 rounded-full bg-light-surface-container-lowest/90 border border-light-outline-variant text-light-on-surface flex items-center justify-center hover:bg-light-surface-container transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+      </button>
+      
+      <div class="grid grid-cols-1 md:grid-cols-12">
+        <!-- Product Visual -->
+        <div class="md:col-span-5 bg-light-surface-container-low min-h-[240px] md:min-h-full">
+          <img id="modal-product-image" src="https://lh3.googleusercontent.com/aida/ALJJyrDc-8xQxR4wB5-Kg4V_pIrVlrRraONgCxbdoz_bt5NxQuL3tuiqm3ukQ8ChsTj0p7nWxACEWSuiOSQ3AybB4v_nXNeslr5Eh82AqXqBne-YxpNRnTbVNXbOYWSFewTLA-jkVkOgUzBs32ReSUvSxDAiR8hNTmLIjrtjib9htXTVupl7KzRficFruB92fLspSu9O6KHdpbBczESEQrQbu860sZcruKqhlltLUmUZ48JrnfV5nPiQ7CqA" alt="Monarch Penny Loafer" class="w-full h-full object-cover" data-stitch-original-src="93c269bc9d545b8e===../../images/loafer_monarch.jpg">
+        </div>
+        
+        <!-- Product Details & WhatsApp Checkout -->
+        <div class="md:col-span-7 p-gutter-lg md:p-gutter-xl flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between gap-gutter-sm pr-gutter-xl">
+              <span id="m-cat" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-wider"></span>
+              <span id="m-price" data-design-text-token="title-lg" class="font-title text-title-lg text-light-secondary tabular-nums"></span>
+            </div>
+            
+            <h2 id="m-name" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface"></h2>
+            
+            <p id="m-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant"></p>
+            
+            <div class="grid grid-cols-2 gap-gutter-sm py-gutter-sm border-y border-light-outline-variant">
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Material</span>
+                <span id="m-material" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface"></span>
+              </div>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Craft Lead Time</span>
+                <span id="m-lead" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface tabular-nums"></span>
+              </div>
+            </div>
+            
+            <!-- EU Size Picker -->
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase">Select EU Size</span>
+              <div class="flex flex-wrap items-center gap-gutter-xs">
+                <button type="button" data-modal-size="39" class="modal-size-chip px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums hover:bg-light-surface-container transition-colors">39</button>
+                <button type="button" data-modal-size="40" class="modal-size-chip px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums hover:bg-light-surface-container transition-colors">40</button>
+                <button type="button" data-modal-size="41" class="modal-size-chip px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums hover:bg-light-surface-container transition-colors">41</button>
+                <button type="button" data-modal-size="42" class="modal-size-chip px-3 py-1.5 rounded-full bg-light-primary text-light-on-primary font-label text-label-md tabular-nums transition-colors">42</button>
+                <button type="button" data-modal-size="43" class="modal-size-chip px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums hover:bg-light-surface-container transition-colors">43</button>
+                <button type="button" data-modal-size="44" class="modal-size-chip px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums hover:bg-light-surface-container transition-colors">44</button>
+                <button type="button" data-modal-size="45" class="modal-size-chip px-3 py-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums hover:bg-light-surface-container transition-colors">45</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Continue in WhatsApp CTA -->
+          <div class="flex flex-col gap-gutter-xs pt-gutter-sm border-t border-light-outline-variant">
+            <a id="m-wa" target="_blank" rel="noopener" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Continue in WhatsApp</span>
+            </a>
+            <span id="modal-order-note" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant text-center">
+              Direct atelier checkout · +234 913 793 2672
+            </span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="../js/supabase.js"></script>
   <script>
     (function() {
-      var orderSummaryText = document.getElementById('order-summary-text');
-      var whatsappLink = document.getElementById('whatsapp-order-link');
-      var monogramInput = document.getElementById('monogram-input');
-      var monogramPreview = document.getElementById('monogram-preview');
+      let orderSummaryText = document.getElementById('order-summary-text');
+      let whatsappLink = document.getElementById('whatsapp-order-link');
+      let monogramInput = document.getElementById('monogram-input');
+      let monogramPreview = document.getElementById('monogram-preview');
       
-      var state = {
+      let state = {
         pair: 'Monarch Penny Loafer',
         size: '42',
         monogram: 'J.C'
       };
       
+      let heroSlides = [
+        { src: '../images/header-1.png', alt: 'Black and ivory chunky penny loafer' },
+        { src: '../images/header-2.png', alt: 'Espresso leather derby shoe' },
+        { src: '../images/header-3.png', alt: 'Cognac braided palm slippers' }
+      ];
+      
+      let heroTimer;
+      
+      function setHeaderSlides(slides) {
+        if (!slides.length) return; // keep the fallback image
+        
+        const stage = document.getElementById('hero-slides');
+        const controls = document.getElementById('hero-controls');
+        let current = 0;
+        
+        const images = slides.map(slide => {
+          const img = document.createElement('img');
+          img.src = slide.src;
+          img.alt = slide.alt || '';
+          img.className = 'absolute inset-0 w-full h-full object-cover object-bottom transition-opacity duration-700 motion-reduce:transition-none';
+          return img;
+        });
+        
+        const buttons = slides.map((slide, i) => {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-label', 'Show image ' + (i + 1));
+          btn.className = 'h-8 w-12 flex items-center rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-white';
+          btn.appendChild(document.createElement('span'));
+          btn.onclick = () => { show(i);
+            play(); };
+          return btn;
+        });
+        
+        function show(index) {
+          current = index;
+          images.forEach((img, i) => {
+            const active = i === index;
+            img.classList.toggle('opacity-100', active);
+            img.classList.toggle('opacity-0', !active);
+            img.setAttribute('aria-hidden', String(!active));
+            buttons[i].setAttribute('aria-pressed', String(active));
+            buttons[i].firstChild.className = 'block h-1 w-full rounded-full ' + (active ? 'bg-accent' : 'bg-white/50');
+          });
+        }
+        
+        function play() {
+          clearInterval(heroTimer); // never run two timers
+          const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+          if (slides.length > 1 && !reduced) {
+            heroTimer = setInterval(() => show((current + 1) % slides.length), 3000);
+          }
+        }
+        
+        stage.replaceChildren(...images);
+        controls.replaceChildren(...(slides.length > 1 ? buttons : []));
+        show(0);
+        play();
+      }
+      
+      setHeaderSlides(heroSlides);
+      
+      
       function updateOrderSummary() {
-        var mono = state.monogram ? ' · Monogram "' + state.monogram + '"' : '';
+        let mono = state.monogram ? ' · Monogram "' + state.monogram + '"' : '';
         orderSummaryText.textContent = state.pair + ' · EU ' + state.size + mono;
-        var msg = encodeURIComponent('Hello The Ednarls Classics! I would like to order: ' + state.pair + ' (EU ' + state.size + (state.monogram ? ', Monogram: ' + state.monogram : '') + ').');
+        let msg = encodeURIComponent('Hello The Ednarls Classics! I would like to order: ' + state.pair + ' (EU ' + state.size + (state.monogram ? ', Monogram: ' + state.monogram : '') + ').');
         whatsappLink.href = 'https://wa.me/2349137932672?text=' + msg;
       }
       
       document.querySelectorAll('.catalog-filter-btn').forEach(function(btn) {
         btn.addEventListener('click', function() {
-          var filter = btn.getAttribute('data-filter');
+          let filter = btn.getAttribute('data-filter');
           document.querySelectorAll('.catalog-filter-btn').forEach(function(b) {
-            var active = b === btn;
+            let active = b === btn;
             b.setAttribute('aria-pressed', active ? 'true' : 'false');
             b.className = active ?
               'catalog-filter-btn px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors' :
               'catalog-filter-btn px-gutter-md py-2 rounded-full border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-md hover:bg-light-surface-container transition-colors';
           });
           document.querySelectorAll('.catalog-card').forEach(function(card) {
-            var cats = (card.getAttribute('data-category') || '').split(' ');
+            let cats = (card.getAttribute('data-category') || '').split(' ');
             card.hidden = filter !== 'all' && cats.indexOf(filter) === -1;
           });
         });
       });
       
-      document.querySelectorAll('.select-pair-btn').forEach(function(btn) {
-        btn.addEventListener('click', function() {
-          state.pair = btn.getAttribute('data-select-pair');
-          updateOrderSummary();
-          document.getElementById('bespoke').scrollIntoView({ behavior: 'smooth' });
-        });
-      });
       
       document.querySelectorAll('.size-chip').forEach(function(btn) {
         btn.addEventListener('click', function() {
           state.size = btn.getAttribute('data-size');
           document.querySelectorAll('.size-chip').forEach(function(b) {
-            var active = b === btn;
+            let active = b === btn;
             b.className = active ?
               'size-chip px-gutter-md py-2 rounded-full bg-light-surface-container-lowest text-light-on-surface font-label text-label-md tabular-nums' :
               'size-chip px-gutter-md py-2 rounded-full border border-light-outline bg-light-primary text-light-on-primary font-label text-label-md tabular-nums';
@@ -501,13 +528,111 @@
       });
       
       monogramInput.addEventListener('input', function() {
-        var val = monogramInput.value.toUpperCase().trim();
+        let val = monogramInput.value.toUpperCase().trim();
         state.monogram = val;
         monogramPreview.textContent = val ? 'NAR · ' + val : 'NAR · PLAIN';
         updateOrderSummary();
       });
       
       updateOrderSummary();
+    })();
+    
+    
+    
+    
+    
+    
+    (async function() {
+      const $ = id => document.getElementById(id);
+      const grid = $('product-grid'),
+        modal = $('product-modal'),
+        close = $('close-buy-modal');
+      const chips = modal.querySelectorAll('.modal-size-chip');
+      let current, size = '42',
+        opener;
+      
+      grid.textContent = 'Loading…';
+      const { data, error } = await db.from('products').select('*')
+        .eq('is_active', true).order('created_at', { ascending: false });
+      if (error) return grid.textContent = 'Could not load products. Please refresh.';
+      
+      grid.innerHTML = data.map(p => `
+    <article data-category="${p.category}" data-price="46000" data-index="2" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="catalog-card h-full flex flex-col justify-between gap-gutter-md pb-gutter-lg border-b border-light-outline-variant">
+<div class="relative flex flex-col gap-gutter-md">
+  <div class="rounded-md overflow-hidden bg-light-surface-container-low h-72">
+    <div class="relative rounded-md overflow-hidden bg-light-surface-container-low h-72">
+      <img src="${imageUrl(p.image_path)}" alt="${esc(p.name)}" class="w-full h-full object-cover">
+        ${badge(p)}
+      <div id="m-badge"></div>
+    </div>
+  </div>
+  <header class="flex items-baseline justify-between gap-gutter-sm">
+    <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">${esc(p.name)}</h2>
+    <span data-design-text-token="title-lg" class="font-title text-title-lg text-light-secondary tabular-nums">${priceHTML(p)}</span>
+  </header>
+  <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${esc(p.description)}</p>
+</div>
+<footer class="flex items-center justify-between gap-gutter-sm">
+  <button type="button" data-id="${p.id}" class="select-pair-btn inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-label text-label-md hover:bg-light-primary-container transition-colors">
+    <span data-design-text-token="label-md">Get a pair</span>
+  </button>
+  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">${esc(p.material)} · EU 39–45</span>
+</footer>
+</article>`).join('') || 'New pairs coming soon.';
+      
+      function update() {
+        chips.forEach(b => {
+          const on = b.dataset.modalSize === size;
+          ['bg-light-primary', 'text-light-on-primary'].forEach(c => b.classList.toggle(c, on));
+          ['border', 'bg-light-surface-container-lowest', 'text-light-on-surface', 'hover:bg-light-surface-container']
+          .forEach(c => b.classList.toggle(c, !on));
+          b.setAttribute('aria-pressed', on);
+        });
+        const msg = [
+          "Hello The Ednarls Classics! I'd like to order:",
+          `Product: ${current.name}`,
+          `Price: ${naira(current.price)}` +
+          (current.discount ? ` (${current.discount}% off, was ${naira(wasPrice(current))})` : ''),
+          `Category: ${LABELS[current.category]}`,
+          `Size: EU ${size}`,
+          `Material: ${current.material || '-'}`,
+          `Lead time: ${current.lead_time || '-'}`,
+          `Photo: ${imageUrl(current.image_path)}`
+        ].join('\n');
+        $('m-wa').href = 'https://wa.me/2349137932672?text=' + encodeURIComponent(msg);
+      }
+      
+      function toggle(open) {
+        modal.hidden = !open;
+        document.body.classList.toggle('overflow-hidden', open);
+        (open ? close : opener)?.focus();
+      }
+      
+      grid.addEventListener('click', e => {
+        opener = e.target.closest('[data-id]');
+        if (!opener) return;
+        current = data.find(p => p.id === opener.dataset.id);
+        size = '42';
+        $('modal-product-image').src = imageUrl(current.image_path);
+        $('modal-product-image').alt = current.name;
+        $('m-cat').textContent = LABELS[current.category];
+        $('m-price').innerHTML = priceHTML(current);
+        $('m-badge').innerHTML = badge(current, 'left-3');
+        $('m-name').textContent = current.name;
+        $('m-desc').textContent = current.description || '';
+        $('m-material').textContent = current.material || '-';
+        $('m-lead').textContent = current.lead_time || '-';
+        update();
+        toggle(true);
+      });
+      
+      chips.forEach(b => b.onclick = () => {
+        size = b.dataset.modalSize;
+        update();
+      });
+      close.onclick = () => toggle(false);
+      modal.onclick = e => { if (e.target === modal) toggle(false); };
+      document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) toggle(false); });
     })();
   </script>
   

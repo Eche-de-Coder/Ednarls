@@ -12,7 +12,7 @@ module.exports = async (req, res) => {
   if (!p) return res.redirect(302, '/');
   
   const off = p.discount ?
-    ` (${p.discount}% off, was ${naira(Math.round(p.price * 100 / (100 - p.discount)))})` : '';
+    ` (${p.discount}% off`:''; //`` was ${naira(Math.round(p.price * 100 / (100 - p.discount)))})` : '';
   const title = esc(`${p.name}: ${naira(p.price)}${off}`);
   const desc = esc([p.description, p.material, p.lead_time].filter(Boolean).join(' · '));
   const image = esc(`${URL_BASE}/storage/v1/object/public/products/${p.image_path}`);
@@ -26,6 +26,6 @@ module.exports = async (req, res) => {
 <meta property="og:image" content="${image}">
 <meta property="og:url" content="https://${esc(req.headers.host)}/${id}">
 <meta name="twitter:card" content="summary_large_image">
-</head><body><a href="/?product=${id}">View product</a>
+</head><body>
 <script>location.replace('/?product=${id}')</script></body></html>`);
 };

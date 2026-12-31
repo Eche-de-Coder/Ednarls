@@ -18,3 +18,19 @@ const priceHTML = p =>
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => `&#${c.charCodeAt(0)};`);
 const LABELS = { loafers: 'Loafers', male: 'Male Shoes', female: 'Female Shoes', palm: 'Palm Slippers', sandals: 'Sandals' };
+
+const shareLink = p => {
+  const site = location.hostname.endsWith('github.io') ?
+    'https://ednarls.vercel.app' : location.origin;
+  return `${site}/${p.id}`;
+};
+
+async function share(p) {
+  const url = shareLink(p);
+  if (navigator.share) {
+    try { await navigator.share({ title: p.name, text: `${p.name}: ${naira(p.price)}`, url }); } catch {}
+  } else {
+    await navigator.clipboard.writeText(url);
+    alert('Link copied');
+  }
+}

@@ -384,6 +384,7 @@
       }
       
       let previewUrl;
+      
       function showPreview() {
         const file = $('prod-image-file').files[0];
         if (previewUrl) URL.revokeObjectURL(previewUrl); // free the old preview
@@ -394,6 +395,21 @@
         if (src) $('prod-preview').src = src;
       }
       $('prod-image-file').onchange = showPreview;
+      
+      
+      async function shrink(file) {
+        const img = await createImageBitmap(file);
+        const k = Math.min(1, 1200 / Math.max(img.width, img.height));
+        const c = document.createElement('canvas');
+        c.width = img.width * k;
+        c.height = img.height * k;
+        const x = c.getContext('2d');
+        x.fillStyle = '#fff';
+        x.fillRect(0, 0, c.width, c.height);
+        x.drawImage(img, 0, 0, c.width, c.height);
+        return new Promise(done => c.toBlob(done, 'image/jpeg', 0.8));
+      }
+      
       
       function openForm(p) {
         editing = p;
@@ -466,8 +482,10 @@
         
         try {
           if (file) {
-            path = Date.now() + '.' + file.name.split('.').pop().toLowerCase();
-            const { error } = await bucket.upload(path, file);
+            /**path = Date.now() + '.' + file.name.split('.').pop().toLowerCase();
+            const { error } = await bucket.upload(path, file);**/
+            path = Date.now() + '.jpg';
+            const { error } = await bucket.upload(path, await shrink(file), { contentType: 'image/jpeg' });
             if (error) throw error;
           }
           const row = {

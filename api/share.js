@@ -12,7 +12,7 @@ module.exports = async (req, res) => {
   if (!p) return res.redirect(302, '/');
   
   const off = p.discount ?
-    ` (${p.discount}% off`:''; //`` was ${naira(Math.round(p.price * 100 / (100 - p.discount)))})` : '';
+    ` (${p.discount}% off)`:''; //`` was ${naira(Math.round(p.price * 100 / (100 - p.discount)))})` : '';
   const title = esc(`${p.name}: ${naira(p.price)}${off}`);
   const desc = esc([p.description, p.material, p.lead_time].filter(Boolean).join(' · '));
   const image = esc(`${URL_BASE}/storage/v1/object/public/products/${p.image_path}`);
